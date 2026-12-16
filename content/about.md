@@ -25,6 +25,6 @@ There's not much [more](/more) to this site. Or is there?
 
 ## Contact
 
-If you want to complain about my lousy writing, point out factual inaccuracies, or send ideas or memes to me: Don't. Okay, maybe do. I'm available at [me@ekunazanu.foo](mailto:me@ekunazanu.foo) and at [Bluesky](https://bsky.app/profile/ekunazanu.foo). Will I respond? Good question.
+If you want to complain about my lousy writing, point out factual inaccuracies, or send ideas or memes to me: Don't. Okay, maybe do. I'm available at [nez@ekunazanu.foo](mailto:nez@ekunazanu.foo). Will I respond? Good question.
 
 I sign my stuff with a [minisign key](/misc/ekunazanu.pub).
