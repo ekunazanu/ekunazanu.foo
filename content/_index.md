@@ -108,7 +108,7 @@ function updateGrid(grid, nextGrid) {
             let neighbors = countNeighbors(grid, i, j);
             if (grid[i][j] == 1 && (neighbors < 2 || neighbors > 3)) {
                 nextGrid[i][j] = 0;
-            } else if (grid[i][j] == 0 && neighbors == 3) {
+            } else if (grid[i][j] == 0 && (neighbors == 3 || neighbors == 6)) {
                 nextGrid[i][j] = 1;
             } else {
                 nextGrid[i][j] = grid[i][j];
