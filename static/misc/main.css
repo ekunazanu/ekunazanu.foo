@@ -132,6 +132,9 @@ button {color: var(--light0); background-color: var(--dark3);} button:active {co
   .print {display: block; font-weight: 600; margin: 0 0 1rem;}
 }
 
+/* hidden, but accessible */
+.hidden-accessible {position:absolute; left:-10000px; top:auto; width:1px; height:1px; overflow:hidden;}
+
 /* responsive head, nav */
 @media screen and (max-width: 75rem) {
   nav {padding: 0 0 4rem; border-bottom: 0.0625rem solid var(--gray3);}
