@@ -1,0 +1,16 @@
+<svg id="LongLogo" viewBox="0 0 106 16" height="1rem" style="margin: 0.75rem 0 1.5rem;" xmlns="http://www.w3.org/2000/svg">
+    <desc>The ekunazanu title logo.</desc>
+    <style>#LongLogo path {fill: var(--fg);}</style>
+    <path id="LongLogoE1" d="M10 9V7C10 4 8 2 5 2 2 2 0 4 0 7V9H2V8H4V9H6V8H8V9Z"></path>
+    <path id="LongLogoE2" d="M0 7V11C0 14 2 16 5 16 8 16 10 14 10 11L7 11C7 12 6.5 13 5 13 3.5 13 3 12 3 11V9.5H10V7Z"></path>
+    <path id="LongLogoK1" d="M12 0V16H15V9.5H16.5L20 16H23L19 8 23 0H20L16.5 6.5H15V0Z"/>
+    <g id="LongLogoGray">
+        <path id="LongLogoU1" d="M24 0V11A5 5 0 0034 11V0H31V11A2 2 0 0127 11V0Z"/>
+        <path id="LongLogoN1" d="M36 16V5A5 5 90 0146 5V16H43V5A2 2 90 0039 5V16Z"/>
+        <path id="LongLogoA1" d="M48 16V5A5 5 90 0158 5V16H55V5A2 2 90 0051 5V7H55V10H51V16Z"/>
+        <path id="LongLogoZ1" d="M60 0H70V3L63.5 13H70V16H60V13L66.5 3H60Z"/>
+        <path id="LongLogoA2" d="M72 16V5A5 5 0 0182 5V16H79V5A2 2 0 0075 5V7H79V10H75V16Z"/>
+        <path id="LongLogoN2" d="M84 16V5A5 5 90 0194 5V16H91V5A2 2 90 0087 5V16Z"/>
+        <path id="LongLogoU2" d="M96 0V11A5 5 90 00106 11V0H103V11A2 2 90 0199 11V0Z"/>
+    </g>
+</svg>
