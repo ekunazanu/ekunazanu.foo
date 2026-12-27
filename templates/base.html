@@ -37,19 +37,19 @@
         <nav{% if current_path is not starting_with(pat="/lab/") %} class="fixednav" {% endif %}><ul>
 
             {% if current_path == "/" %}
-            <li><h1><span class="hidden-accessible">ekunazanu.foo</span>
+            <li><h1><span class="hidden-accessible">ekunazanu.foo</span></h1>
             {{ <loadData path="/misc/logo.svg" /> }}
-            </h1></li>
+            </li>
             {% elif current_path == "/log/" or current_path == "/lab/" or current_path == "/more/" %}
             <style>#LongLogo { cursor: pointer; } #LongLogo:hover #LongLogoGray path { fill: var(--gray2); }</style>
-            <li><h1><a href="{{ config.base_url }}"><span class="hidden-accessible">ekunazanu.foo</span>
+            <li><a href="{{ config.base_url }}"><h1><span class="hidden-accessible">ekunazanu.foo</span></h1>
             {{ <loadData path="/misc/logo.svg" /> }}
-            </a></h1></li>
+            </a></li>
             {% else %}
             <style>#LongLogo { cursor: pointer; } #LongLogo:hover #LongLogoGray path { fill: var(--gray2); }</style>
-            <li><h2><a href="{{ config.base_url }}"><span class="hidden-accessible">ekunazanu.foo</span>
+            <li><a href="{{ config.base_url }}"><h2><span class="hidden-accessible">ekunazanu.foo</span></h2>
             {{ <loadData path="/misc/logo.svg" /> }}
-            </a></h2></li>
+            </a></li>
             {% endif %}
 
             {% if current_path == "/log/" %}
