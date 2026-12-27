@@ -34,7 +34,7 @@
 
     </head>
     <body>
-        <nav{% if current_path == "/log/" or current_path == "/lab/" %} class="fixednav" {% endif %}><ul>
+        <nav{% if current_path is not starting_with(pat="/lab/") %} class="fixednav" {% endif %}><ul>
 
             {% if current_path == "/" %}
             <li><h1><span class="hidden-accessible">ekunazanu.foo</span>
