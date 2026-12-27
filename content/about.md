@@ -13,7 +13,7 @@ Hi! I am just another nerd on the internet. I like experimenting with stuff — 
 
 {{ <picture src="/media/other/invertible.doodle-frustrated-looking-at-computer.avif" alt="doodle of frustrated person looking at their computer" /> }}
 
-I also like doodling I guess.
+I also like [doodling](/doodles) I guess.
 
 ## We Blog
 
